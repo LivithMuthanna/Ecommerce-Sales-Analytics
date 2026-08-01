@@ -274,7 +274,7 @@ Ecommerce-Sales-Analytics/
 
 Superstore Sales Dataset
 
--Contains:
+Contains:
 
 - Orders
 - Customers
