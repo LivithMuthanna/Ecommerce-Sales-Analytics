@@ -103,8 +103,8 @@ Ecommerce-Sales-Analytics/
 │   └── top_customers_sales.png
 │
 ├── notebooks/
-│   ├── dashboard_preview.png
-│   ├── category_profit.png
+│   ├── EDA.ipynb
+│   ├── SQL_Preparations.ipynb
 │
 ├── sql/
 │   ├── business_queries.sql
