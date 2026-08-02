@@ -77,6 +77,13 @@ The project follows the complete analytics pipeline:
 Ecommerce-Sales-Analytics/
 │
 ├── dashboard/
+│   ├── Superstore_Dashboard.pbix
+│
+├── data/
+│   ├── cleaned_superstore.csv
+│   ├── superstore.csv
+│
+├── images/
 │   ├── dashboard_preview.png
 │   ├── category_profit.png
 │   ├── category_sales.png
@@ -95,13 +102,12 @@ Ecommerce-Sales-Analytics/
 │   ├── top_customers_profit.png
 │   └── top_customers_sales.png
 │
-├── data/
-│
 ├── notebooks/
+│   ├── dashboard_preview.png
+│   ├── category_profit.png
 │
 ├── sql/
-│
-├── powerbi/
+│   ├── business_queries.sql
 │
 ├── README.md
 ├── LICENSE
