@@ -77,11 +77,11 @@ The project follows the complete analytics pipeline:
 Ecommerce-Sales-Analytics/
 │
 ├── dashboard/
-│   ├── Superstore_Dashboard.pbix
+│   └── Superstore_Dashboard.pbix
 │
 ├── data/
 │   ├── cleaned_superstore.csv
-│   ├── superstore.csv
+│   └── superstore.csv
 │
 ├── images/
 │   ├── dashboard_preview.png
@@ -104,10 +104,10 @@ Ecommerce-Sales-Analytics/
 │
 ├── notebooks/
 │   ├── EDA.ipynb
-│   ├── SQL_Preparations.ipynb
+│   └── SQL_Preparation.ipynb
 │
 ├── sql/
-│   ├── business_queries.sql
+│   └── business_queries.sql
 │
 ├── README.md
 ├── LICENSE
