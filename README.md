@@ -36,7 +36,11 @@ The project follows the complete analytics pipeline:
 
 ## Interactive Dashboard
 
+<div align="center">
+
 ![Dashboard](images/dashboard/dashboard_preview.png)
+
+</div>
 
 ---
 
