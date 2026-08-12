@@ -1,4 +1,8 @@
-# 📊 E-Commerce Sales Analytics Dashboard
+<div align="center">
+
+#  E-Commerce Sales Analytics Dashboard
+
+</div>
 
 <div align="center">
 
@@ -40,12 +44,12 @@ The project follows the complete analytics pipeline:
 
 ### Executive KPIs
 
-- 💰 Total Sales
-- 📈 Total Profit
-- 🛒 Total Orders
-- 👥 Total Customers
-- 📊 Profit Margin
-- 💵 Average Order Value
+-  Total Sales
+-  Total Profit
+-  Total Orders
+-  Total Customers
+-  Profit Margin
+-  Average Order Value
 
 ---
 
